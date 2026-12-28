@@ -6,6 +6,12 @@ An AI-powered weather application that provides real-time weather information fo
 
 **[Open Soumya Weather GPT](https://soumya-weather-gpt.vercel.app/)**
 
+## 🏆 Hackathon Project
+
+**Soumya Weather GPT** was developed as part of a hackathon. During the hackathon, we designed and built a real-time weather application that allows users to search for cities and access current weather information through a simple and responsive interface.
+
+The project provided practical experience in teamwork, rapid development, API integration, and real-world problem-solving.
+
 ## ✨ Features
 
 - 🌍 Search weather information for different cities.
@@ -62,7 +68,7 @@ npm run build
 
 This project is deployed using **Vercel**.
 
-**Live Application:** https://soumya-weather-gpt.vercel.app/
+**Live Application:** [Soumya Weather GPT](https://soumya-weather-gpt.vercel.app/)
 
 ## 🎯 Project Objective
 
@@ -76,4 +82,4 @@ GitHub: [@Soumyasriau](https://github.com/Soumyasriau)
 
 ---
 
-⭐ If you like this project, feel free to explore the repository and share your feedback!
+⭐ If you find this project useful, consider giving it a star!
